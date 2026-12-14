@@ -16,16 +16,6 @@ int bitwiseXor(int a,int b)
     return a^b;
 }
 
-int bitwiseleftshift(int a,int b)
-{
-    return a<<b;
-}
-
-int bitwiseRightSift(int a,int b)
-{
-    return a>>b;
-}
-
 int main()
 {
     int a,b;
@@ -34,6 +24,4 @@ int main()
     cout<<"Bitwise AND: "<<bitwiseAnd(a,b)<<endl;
     cout<<"Bitwise OR: "<<bitwiseOr(a,b)<<endl;
     cout<<"Bitwise XOR: "<<bitwiseXor(a,b)<<endl;
-    cout<<"Left Shift: "<<bitwiseleftshift(a,b)<<endl;
-    cout<<"Right Shift: "<<bitwiseRightSift(a,b)<<endl;
 }
